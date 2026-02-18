@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Seni Seviyorum 💖</title>
+<style>
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100vh;
+    margin: 0;
+    background-color: #ffe6e6;
+    font-family: Arial, sans-serif;
+}
+h1 {
+    font-size: 3em;
+    color: #ff1a75;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px #ffcccc;
+}
+.heart {
+    width: 100px;
+    height: 90px;
+    position: relative;
+    transform: rotate(-45deg);
+    animation: beat 1s infinite;
+}
+.heart::before,
+.heart::after {
+    content: "";
+    width: 100px;
+    height: 90px;
+    background: red;
+    border-radius: 50%;
+    position: absolute;
+}
+.heart::before { top: -50px; left: 0; }
+.heart::after { left: 50px; top: 0; }
+
+@keyframes beat {
+    0%, 100% { transform: rotate(-45deg) scale(1); }
+    50% { transform: rotate(-45deg) scale(1.2); }
+}
+</style>
+</head>
+<body>
+<h1>SENİ SEVİYORUM</h1>
+<div class="heart"></div>
+</body>
+</html>
